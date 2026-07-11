@@ -99,7 +99,7 @@ Webcam Frame
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/driver-monitoring-system.git
+git clone https://github.com/MehdiD0/driver-monitoring-system.git
 cd driver-monitoring-system
 ```
 
